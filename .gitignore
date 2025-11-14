@@ -1,0 +1,33 @@
+# Python backend
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+backend/uploads/
+
+# Flask instance folder if exists
+instance/
+
+# Flutter frontend
+frontend/build/
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/.packages
+frontend/pubspec.lock
+frontend/ios/Flutter/Flutter.framework
+frontend/ios/Flutter/Flutter.podspec
+frontend/ios/Pods/
+frontend/ios/Runner.xcworkspace/
+frontend/.idea/
+frontend/.vscode/
+frontend/android/.gradle/
+frontend/android/app/build/
+frontend/android/.idea/
+frontend/.firebase/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+*.log

@@ -1,0 +1,7 @@
+Flask==3.0.0
+flask-cors==4.0.0
+transformers==4.46.0
+torch==2.9.1
+PyMuPDF==1.23.8
+Werkzeug==3.0.1
+gunicorn==21.2.0
